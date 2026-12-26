@@ -1,15 +1,25 @@
 # waku
 
-tiling window manager for android (x86_64 / aarch64) written in rust
+lightweight tiling window manager for linux (x86_64) written in rust
 
-### goals
+### features
 
-- **lightweight** -- minimal ram & cpu overhead
-- **native** -- zero bloat, built for x86_64 and aarch64 android
-- **keyboard-driven** -- desktop-style tiling and workspaces on mobile/x86
+- **low overhead** -- minimal ram & cpu usage
+- **keyboard-driven** -- fast window tiling, workspaces, and clean keybinds
+- **pure rust** -- built from scratch without heavy dependencies
 
 ### build
 
 ```sh
-cargo ndk -t arm64-v8a -t x86_64 build --release
+git clone https://github.com
+cd waku
+cargo build --release
+```
+
+### usage
+
+run directly from tty or `.xinitrc`:
+
+```sh
+exec ./target/release/waku
 ```
